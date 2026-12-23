@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://luvvr.net">
-    <img src="./assets/luvvr-pfp-circle.png" width="160" height="160" alt="luvvr's circular pink fox portrait" />
+    <img src="./assets/luvvr_pfp_anim_nobg_1024.webp" width="160" height="160" alt="luvvr's circular pink fox portrait" />
   </a>
 </p>
 
